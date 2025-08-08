@@ -3,6 +3,7 @@ from RPA.Excel.Files import Files
 from web_element import WebElement
 
 class LocatorsPage:
+    """All locators are exist"""
     def __init__(self, browser):
         self.http = HTTP()
         self.file = Files()
